@@ -6,6 +6,7 @@
   1. cofee
   2. tea
   - tea
-  |table1|table2|
- |----|-----|
+|table1|table2|
+
+|----|-----|
 |hello|hi|
