@@ -1,6 +1,6 @@
 # cafe managment system
 ## heading2
-** bold**
+** bold **
 * italic *
   abcd
   1. cofee
